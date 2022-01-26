@@ -1,1 +1,4 @@
-Welcome to the avengers wiki!
+# Welcome to the avengers wiki!
+
+## Para mayor información
+Escríbame a [Escribame aqui](Contact)
