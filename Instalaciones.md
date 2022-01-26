@@ -9,4 +9,4 @@ o
 yarn install
 ```
 
-3. Ejecutar ```npm install```
+3. Ejecutar ```npm start```
